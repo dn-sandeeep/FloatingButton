@@ -36,7 +36,8 @@ class MainActivity : ComponentActivity() {
                             onDismissRequest = { showDialog = false },
                             onConfirmation = {
                                 showDialog = false
-                            }
+                            },
+                            innerPadding = innerPadding
                         )
                     }
                 }

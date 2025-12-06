@@ -1,6 +1,7 @@
 package com.sandeep.floatingbutton
 
 import androidx.compose.foundation.layout.Column
+import androidx.compose.foundation.layout.PaddingValues
 import androidx.compose.foundation.layout.Row
 import androidx.compose.material.icons.Icons
 import androidx.compose.material.icons.filled.Edit
@@ -31,6 +32,7 @@ fun ExtendedExample(onClick: () -> Unit) {
 fun InputDialog(
     onDismissRequest: () -> Unit,
     onConfirmation: () -> Unit,
+    paddingValues: PaddingValues
 ) {
     var text1 by remember { mutableStateOf("") }
     var text2 by remember { mutableStateOf("") }
