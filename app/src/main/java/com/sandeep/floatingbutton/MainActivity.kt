@@ -37,7 +37,7 @@ class MainActivity : ComponentActivity() {
                             onConfirmation = {
                                 showDialog = false
                             },
-                            innerPadding = innerPadding
+                            paddingValues = innerPadding
                         )
                     }
                 }
